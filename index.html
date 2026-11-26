@@ -118,28 +118,36 @@
     <!-- Hero Section -->
     <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
-            <div class="max-w-3xl">
-                <p class="text-primary font-medium mb-4">Halo, saya</p>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-                    Rakha Pratama Putra
-                </h1>
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-400 mb-6">
-                    <span class="gradient-text">Web Developer</span> | UI/UX Designer | AR Developer
-                </h2>
-                <p class="text-lg text-gray-400 mb-8 leading-relaxed">
-                    Fresh Graduate D4 Teknologi Informatika Multimedia Digital yang berfokus pada pengembangan web, 
-                    UI/UX, dan Augmented Reality. Siap mengaplikasikan pengetahuan dan mengembangkan solusi digital yang inovatif.
-                </p>
-                <div class="flex flex-wrap gap-4">
-                    <a href="#projects" class="px-6 py-3 bg-gradient-to-r from-primary to-purple-600 rounded-lg font-medium hover:shadow-lg hover:shadow-primary/25 transition-all duration-300">
-                        Lihat Proyek
-                    </a>
-                    <a href="#contact" class="px-6 py-3 border border-gray-700 rounded-lg font-medium hover:bg-card hover:border-primary transition-all duration-300">
-                        Hubungi Saya
-                    </a>
-                    <a href="https://github.com/rakhalord18" target="_blank" class="px-6 py-3 border border-gray-700 rounded-lg font-medium hover:bg-card hover:border-primary transition-all duration-300">
-                        <i class="fab fa-github mr-2"></i>GitHub
-                    </a>
+            <div class="grid lg:grid-cols-[auto_1fr] gap-10 items-center">
+                <!-- Foto Profil (ukuran kecil, ganti src dengan foto kamu nanti) -->
+                <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-primary to-purple-600 p-1 shadow-lg shadow-primary/20">
+                    <div class="w-full h-full rounded-full bg-dark flex items-center justify-center overflow-hidden">
+                        <img src="foto_profil.jpg" alt="Foto Rakha Pratama Putra" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="max-w-3xl">
+                    <p class="text-primary font-medium mb-4">Halo, saya</p>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
+                        Rakha Pratama Putra
+                    </h1>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-400 mb-6">
+                        <span class="gradient-text">Web Developer</span> | UI/UX Designer | AR Developer
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                        Fresh Graduate D4 Teknologi Informatika Multimedia Digital yang berfokus pada pengembangan web, 
+                        UI/UX, dan Augmented Reality. Siap mengaplikasikan pengetahuan dan mengembangkan solusi digital yang inovatif.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#projects" class="px-6 py-3 bg-gradient-to-r from-primary to-purple-600 rounded-lg font-medium hover:shadow-lg hover:shadow-primary/25 transition-all duration-300">
+                            Lihat Proyek
+                        </a>
+                        <a href="#contact" class="px-6 py-3 border border-gray-700 rounded-lg font-medium hover:bg-card hover:border-primary transition-all duration-300">
+                            Hubungi Saya
+                        </a>
+                        <a href="https://github.com/rakhalord18" target="_blank" class="px-6 py-3 border border-gray-700 rounded-lg font-medium hover:bg-card hover:border-primary transition-all duration-300">
+                            <i class="fab fa-github mr-2"></i>GitHub
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -258,9 +266,8 @@
                     </div>
                     <div class="p-6">
                         <h3 class="text-xl font-semibold mb-2">AR Profesi</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Aplikasi pembelajaran berbasis Augmented Reality (AR) menggunakan Unity dan MediaPipe dengan fitur body tracking 
-                            untuk memperkenalkan enam jenis profesi kepada anak usia dini di TK Aisyiyah 11 Palembang.
+                        <p class="text-gray-400 text-sm mb-4">
+                            Aplikasi AR pembelajaran profesi untuk anak dengan body tracking
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">Unity</span>
@@ -268,11 +275,9 @@
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">AR</span>
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">Body Tracking</span>
                         </div>
-                        <div class="flex gap-3">
-                            <span class="text-sm text-gray-500 flex items-center">
-                                <i class="fas fa-graduation-cap mr-2"></i>Tugas Akhir 2026
-                            </span>
-                        </div>
+                        <a href="https://github.com/Rakhalord18/AR-Profesi" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-purple-400 transition-colors">
+                            <i class="fab fa-github mr-2"></i>Lihat Source
+                        </a>
                     </div>
                 </div>
                 
@@ -283,20 +288,17 @@
                     </div>
                     <div class="p-6">
                         <h3 class="text-xl font-semibold mb-2">SIGMA</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Sistem Informasi Presensi dan Monitoring Magang untuk PT Pertamina ICT Zona 4 Prabumulih. 
-                            Fitur presensi, kegiatan harian, pengajuan izin, verifikasi laporan, dan rekap PDF/Excel.
+                        <p class="text-gray-400 text-sm mb-4">
+                            Sistem presensi dan monitoring magang berbasis web
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">PHP Native</span>
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">MySQL</span>
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">Tabler</span>
                         </div>
-                        <div class="flex gap-3">
-                            <span class="text-sm text-gray-500 flex items-center">
-                                <i class="fas fa-briefcase mr-2"></i>Magang Project
-                            </span>
-                        </div>
+                        <a href="https://github.com/Rakhalord18/SIGMA" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-purple-400 transition-colors">
+                            <i class="fab fa-github mr-2"></i>Lihat Source
+                        </a>
                     </div>
                 </div>
                 
@@ -307,9 +309,8 @@
                     </div>
                     <div class="p-6">
                         <h3 class="text-xl font-semibold mb-2">KENTEN</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Aplikasi web untuk mengelola kompetisi, dirancang untuk memudahkan proses administrasi 
-                            dan pengelolaan data kompetisi secara digital menggantikan proses pencatatan manual.
+                        <p class="text-gray-400 text-sm mb-4">
+                            Aplikasi web untuk mengelola data kompetisi secara digital
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">PHP</span>
@@ -318,6 +319,9 @@
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">JavaScript</span>
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">jQuery</span>
                         </div>
+                        <a href="https://github.com/m4iev/kenten" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-purple-400 transition-colors">
+                            <i class="fab fa-github mr-2"></i>Lihat Source
+                        </a>
                     </div>
                 </div>
                 
@@ -328,9 +332,8 @@
                     </div>
                     <div class="p-6">
                         <h3 class="text-xl font-semibold mb-2">Ecowise</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Proyek website hasil kolaborasi tim pada program Studi Independen VINIX 7. 
-                            Berkontribusi dalam perancangan UI/UX dan pengembangan website.
+                        <p class="text-gray-400 text-sm mb-4">
+                            Landing page produk ramah lingkungan hasil kolaborasi tim VINIX 7
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">UI/UX Design</span>
@@ -338,11 +341,9 @@
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">CSS</span>
                             <span class="px-2 py-1 bg-dark rounded text-xs text-gray-300">JavaScript</span>
                         </div>
-                        <div class="flex gap-3">
-                            <span class="text-sm text-gray-500 flex items-center">
-                                <i class="fas fa-users mr-2"></i>Team Project - VINIX 7
-                            </span>
-                        </div>
+                        <a href="https://github.com/Rakhalord18/Ecowise" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-purple-400 transition-colors">
+                            <i class="fab fa-github mr-2"></i>Lihat Source
+                        </a>
                     </div>
                 </div>
             </div>
@@ -486,7 +487,7 @@
     <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
         <div class="max-w-7xl mx-auto text-center">
             <p class="text-gray-400">
-                © 2026 Rakha Pratama Putra. Dibuat dengan <i class="fas fa-heart text-red-500"></i> menggunakan HTML, Tailwind CSS & JavaScript
+                © 2026 Rakha Pratama Putra
             </p>
         </div>
     </footer>
